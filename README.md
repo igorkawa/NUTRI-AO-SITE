@@ -1,5 +1,7 @@
 # NUTRIX — Plataforma Web de Gestão Nutricional e Saúde Digital
 
+🔗 **Acesse a aplicação online:** [https://nutricao-iota.vercel.app/](https://nutricao-iota.vercel.app/)
+
 O **NUTRIX** é uma aplicação web (*Single Page Application*) voltada ao planejamento alimentar, monitoramento antropométrico e apoio ao acompanhamento nutricional clínico. O sistema atende tanto usuários individuais quanto nutricionistas, integrando equações metabólicas oficiais, a Tabela Brasileira de Composição de Alimentos (TACO), visualização gráfica de evolução e inteligência artificial generativa.
 
 ---
@@ -41,6 +43,7 @@ O **NUTRIX** é uma aplicação web (*Single Page Application*) voltada ao plane
 | **Visualização de Dados** | Chart.js, `chartjs-plugin-datalabels` |
 | **Inteligência Artificial** | OpenAI API (`o3-mini`) e módulo compatível com Google Gemini API (`gemini-3.5-flash`) |
 | **Recursos Web e Dados** | Web Speech API, Tabela TACO (JSON local), Google Apps Script |
+| **Deploy** | Vercel |
 
 ---
 
